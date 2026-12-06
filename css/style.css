@@ -20,6 +20,8 @@ p {
     line-height: 1.8 ;/*25px(line-height):14px(font-size)*/
 }
 
+/*Header*/
+
 .header {
     padding: 20px 0;
 }
@@ -57,4 +59,37 @@ color: #0082F3;
 
 .header__nav a:active {
 color: #0062b6;
+}
+
+/*MAIN*/
+
+.main {
+}
+
+/*WELCOME*/
+
+.welcome {
+    min-height: 600px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #fff;
+    text-align: center;
+
+    background-color:#282936 ;
+    background-image: url("../img/logo.png");
+    background-size: cover;
+    background-position: center;
+}
+.container {
+}
+.welcome__heading {
+}
+.welcome__links {
+}
+.link-primary {
+}
+.link {
 }
