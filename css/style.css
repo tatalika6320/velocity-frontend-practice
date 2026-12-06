@@ -1,0 +1,21 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans&display=swap');
+
+/* Global styles */
+
+body{
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 970x;
+    padding: 0 15px;
+    margin: o auto;
+}
+
+p {
+    color: #6A859C;
+    line-height: 1.8 ;/*25px(line-height):14px(font-size)*/
+}
